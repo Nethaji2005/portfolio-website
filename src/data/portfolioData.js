@@ -3,74 +3,78 @@
 // ============================================================
 
 export const personalInfo = {
-  name: "Alex Johnson",
-  firstName: "Alex",
-  tagline: "Web Developer & UI Craftsman",
-  role: "Full-Stack Web Developer",
-  bio: "I build fast, beautiful, and scalable web experiences. Passionate about turning complex problems into clean, user-friendly interfaces — from pixel-perfect UIs to robust back-end APIs.",
+  name: "Nethaji M",
+  firstName: "Nethaji",
+  tagline: "Full Stack Developer | MERN Stack | AI & Data Analytics",
+  role: "Full Stack Developer | MERN Stack Enthusiast | AI & Data Analytics Learner",
+  bio: "Final-year Computer Science Engineering student passionate about Full Stack Development, Artificial Intelligence, and Data Analytics. I build modern web applications and AI-powered solutions that solve real-world problems.",
   longBio: [
-    "Hi, I'm Alex — a full-stack web developer with 3+ years of experience building modern web applications. I specialise in React, Node.js, and cloud-first architectures that are both performant and maintainable.",
-    "My journey into tech started out of curiosity and quickly became a full-time obsession. I love the intersection of design and engineering — where aesthetics meet functionality. I care deeply about developer experience, clean code, and making the web more accessible.",
-    "When I'm not coding, you'll find me contributing to open-source projects, writing technical blog posts, or exploring new coffee spots around the city.",
+    "I'm Nethaji M, a final-year Computer Science and Engineering student with a strong interest in Full Stack Development, Artificial Intelligence, and Data Analytics.",
+    "I enjoy building scalable web applications using the MERN stack while exploring AI technologies like Machine Learning, Computer Vision, and Natural Language Processing. Through internships and academic projects, I have gained hands-on experience in developing real-world applications, working with databases, REST APIs, and deploying complete solutions.",
+    "I'm always eager to learn new technologies, solve challenging problems, and contribute to impactful software projects.",
   ],
-  email: "alex.johnson@email.com",
-  location: "San Francisco, CA",
-  resumeUrl: "#", // Replace with actual resume PDF URL
+  email: "nethajin023@gmail.com",
+  location: "Tirupur, Tamil Nadu, India",
+  resumeUrl: "https://drive.google.com/file/d/1qdRuRMzy5MH4wqXPI3ihQguAZMdqkXAY/view?usp=drive_link",
   availableForWork: true,
   social: {
-    github: "https://github.com",
-    linkedin: "https://linkedin.com",
-    twitter: "https://twitter.com",
-    instagram: "https://instagram.com",
+    github: "https://github.com/Nethaji2005",
+    linkedin: "https://www.linkedin.com/in/nethaji-m-411284299",
+    twitter: null, // Not on Twitter/X
+    instagram: "https://www.instagram.com/nethaji_18_",
+    leetcode: "https://leetcode.com/u/nethaji_18_/",
   },
 };
 
 export const skills = [
-  { name: "React", icon: "SiReact", color: "#61DAFB" },
-  { name: "JavaScript", icon: "SiJavascript", color: "#F7DF1E" },
-  { name: "TypeScript", icon: "SiTypescript", color: "#3178C6" },
-  { name: "Node.js", icon: "SiNodedotjs", color: "#339933" },
-  { name: "Tailwind CSS", icon: "SiTailwindcss", color: "#06B6D4" },
-  { name: "Next.js", icon: "SiNextdotjs", color: "#FFFFFF" },
-  { name: "Python", icon: "SiPython", color: "#3776AB" },
-  { name: "MongoDB", icon: "SiMongodb", color: "#47A248" },
-  { name: "PostgreSQL", icon: "SiPostgresql", color: "#4169E1" },
-  { name: "Docker", icon: "SiDocker", color: "#2496ED" },
-  { name: "Git", icon: "SiGit", color: "#F05032" },
-  { name: "AWS", icon: "SiAmazon", color: "#FF9900" },
+  // Languages
+  { name: "Java",         icon: "SiJava",             color: "#ED8B00", category: "Languages" },
+  { name: "Python",       icon: "SiPython",            color: "#3776AB", category: "Languages" },
+  { name: "JavaScript",   icon: "SiJavascript",        color: "#F7DF1E", category: "Languages" },
+  { name: "HTML5",        icon: "SiHtml5",             color: "#E34F26", category: "Languages" },
+  { name: "CSS3",         icon: "SiCss3",              color: "#1572B6", category: "Languages" },
+  // Frontend
+  { name: "React.js",     icon: "SiReact",             color: "#61DAFB", category: "Frontend" },
+  { name: "Vite",         icon: "SiVite",              color: "#646CFF", category: "Frontend" },
+  { name: "Bootstrap",    icon: "SiBootstrap",         color: "#7952B3", category: "Frontend" },
+  { name: "Tailwind CSS", icon: "SiTailwindcss",       color: "#06B6D4", category: "Frontend" },
+  // Backend
+  { name: "Node.js",      icon: "SiNodedotjs",         color: "#339933", category: "Backend" },
+  { name: "Express.js",   icon: "SiExpress",           color: "#FFFFFF", category: "Backend" },
+  // Database
+  { name: "MongoDB",      icon: "SiMongodb",           color: "#47A248", category: "Database" },
+  { name: "Firebase",     icon: "SiFirebase",          color: "#FFCA28", category: "Database" },
+  // AI / ML
+  { name: "OpenCV",       icon: "SiOpencv",            color: "#5C3EE8", category: "AI / ML" },
+  { name: "PyTorch",      icon: "SiPytorch",           color: "#EE4C2C", category: "AI / ML" },
+  { name: "YOLOv8",       icon: "YOLOv8",              color: "#a855f7", category: "AI / ML" },
+  { name: "NLP",          icon: "NLP",                 color: "#a855f7", category: "AI / ML" },
+  // Tools
+  { name: "Git",          icon: "SiGit",               color: "#F05032", category: "Tools" },
+  { name: "GitHub",       icon: "SiGithub",            color: "#FFFFFF", category: "Tools" },
+  { name: "VS Code",      icon: "SiVisualstudiocode",  color: "#007ACC", category: "Tools" },
+  { name: "Postman",      icon: "SiPostman",           color: "#FF6C37", category: "Tools" },
+  { name: "Netlify",      icon: "SiNetlify",           color: "#00C7B7", category: "Tools" },
+  { name: "Google Colab", icon: "SiGooglecolab",       color: "#F9AB00", category: "Tools" },
 ];
 
 export const experience = [
+  // ── Work ──────────────────────────────────────────────────
   {
-    year: "2023 – Present",
-    role: "Senior Frontend Developer",
-    company: "TechCorp Inc.",
+    year: "Add dates",   // ← Replace with your actual dates
+    role: "Data Analyst Intern",
+    company: "ELRAFACT Technology Solutions",
     description:
-      "Led a 4-person frontend team to rebuild the SaaS dashboard in React + TypeScript, reducing load time by 60% and improving user retention by 35%.",
+      "Worked on data analysis and AI-based projects using Python and analytics tools.",
     type: "work",
   },
+  // ── Education ─────────────────────────────────────────────
   {
-    year: "2022 – 2023",
-    role: "Full-Stack Developer",
-    company: "StartupHub",
+    year: "Expected 2027",
+    role: "Bachelor of Engineering — Computer Science and Engineering",
+    company: "Nandha Engineering College",
     description:
-      "Built 3 client products end-to-end using Next.js, Node.js, and PostgreSQL. Managed CI/CD pipelines using GitHub Actions and AWS.",
-    type: "work",
-  },
-  {
-    year: "2021 – 2022",
-    role: "Junior Web Developer",
-    company: "DigitalEdge Agency",
-    description:
-      "Developed responsive marketing websites and landing pages for 15+ clients. Worked closely with UI/UX designers to implement pixel-perfect layouts.",
-    type: "work",
-  },
-  {
-    year: "2018 – 2022",
-    role: "B.Sc. Computer Science",
-    company: "State University",
-    description:
-      "Graduated with First Class Honors. Focused on algorithms, data structures, and software engineering. Led the coding club for two years.",
+      "Pursuing a BE in CSE with a focus on Full Stack Development, Artificial Intelligence, and Data Analytics. Active in academic projects and coding initiatives.",
     type: "education",
   },
 ];
@@ -78,76 +82,52 @@ export const experience = [
 export const projects = [
   {
     id: 1,
-    title: "DevFlow SaaS Dashboard",
+    title: "AI Crowd Safety System",
     description:
-      "A full-featured SaaS analytics dashboard with real-time charts, team management, and subscription billing powered by Stripe. Built for developer productivity teams.",
-    techStack: ["React", "TypeScript", "Node.js", "PostgreSQL", "Stripe"],
+      "AI-powered crowd monitoring system that detects crowd density using Computer Vision and Deep Learning to improve public safety through real-time prediction and monitoring.",
+    techStack: ["React", "Node.js", "Firebase", "Python", "YOLOv8", "OpenCV", "PyTorch"],
     image: null,
-    category: "fullstack",
+    category: "ai",
     liveUrl: "#",
     githubUrl: "#",
     featured: true,
   },
   {
     id: 2,
-    title: "ShopEase E-Commerce",
+    title: "PDF Query Assistant",
     description:
-      "A fully functional online store with product management, cart, checkout, and order tracking. Features real-time inventory updates via WebSockets.",
-    techStack: ["Next.js", "MongoDB", "Tailwind CSS", "Redux"],
+      "AI chatbot that lets users upload PDF documents and ask questions about them using Natural Language Processing.",
+    techStack: ["Python", "NLP", "HTML", "CSS", "JavaScript"],
     image: null,
-    category: "fullstack",
+    category: "ai",
     liveUrl: "#",
     githubUrl: "#",
     featured: true,
   },
   {
     id: 3,
-    title: "TaskMate App",
+    title: "Bala Tarpaulins Inventory",
     description:
-      "A beautiful, drag-and-drop kanban board task manager with team collaboration, due date reminders, and dark/light theme toggle.",
-    techStack: ["React", "Firebase", "Tailwind CSS", "DnD Kit"],
+      "Complete inventory management system for stock, sales, purchases, and customer management built with the MERN stack.",
+    techStack: ["MongoDB", "Express.js", "React", "Node.js"],
     image: null,
-    category: "frontend",
+    category: "fullstack",
     liveUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/Nethaji2005/BalaTarpaulins",
     featured: false,
   },
   {
     id: 4,
-    title: "CodeSnip CLI Tool",
+    title: "Online Voting System",
     description:
-      "A Node.js command-line tool that lets developers save, tag, search, and share code snippets directly from the terminal. Published on npm.",
-    techStack: ["Node.js", "SQLite", "Commander.js"],
+      "Secure online voting platform with authentication and vote management ensuring data integrity and user privacy.",
+    techStack: ["HTML", "CSS", "JavaScript", "Node.js", "MongoDB"],
     image: null,
-    category: "backend",
+    category: "fullstack",
     liveUrl: "#",
-    githubUrl: "#",
-    featured: false,
-  },
-  {
-    id: 5,
-    title: "PortfolioGen",
-    description:
-      "An open-source portfolio generator that scaffolds a beautiful, customisable developer portfolio from a single JSON config file.",
-    techStack: ["React", "Vite", "Tailwind CSS", "JavaScript"],
-    image: null,
-    category: "frontend",
-    liveUrl: "#",
-    githubUrl: "#",
-    featured: false,
-  },
-  {
-    id: 6,
-    title: "WeatherNow API",
-    description:
-      "A REST API built with Express.js that aggregates weather data from multiple providers, with caching, rate-limiting, and OpenAPI docs.",
-    techStack: ["Node.js", "Express", "Redis", "Docker"],
-    image: null,
-    category: "backend",
-    liveUrl: "#",
-    githubUrl: "#",
+    githubUrl: "https://github.com/Nethaji2005/online_voting",
     featured: false,
   },
 ];
 
-export const categories = ["All", "Frontend", "Fullstack", "Backend"];
+export const categories = ["All", "Fullstack", "AI / ML"];

@@ -3,9 +3,9 @@ import { personalInfo } from "../data/portfolioData";
 import {
   FaGithub,
   FaLinkedin,
-  FaTwitter,
   FaInstagram,
 } from "react-icons/fa";
+import { SiLeetcode } from "react-icons/si";
 import { HiMail, HiLocationMarker, HiCheckCircle, HiExclamationCircle } from "react-icons/hi";
 
 // ── Contact page ──────────────────────────────────────────────────────────────
@@ -18,10 +18,10 @@ export default function Contact() {
   const [status, setStatus] = useState("idle"); // idle | submitting | success | error
 
   const socialLinks = [
-    { href: personalInfo.social.github, icon: <FaGithub />, label: "GitHub" },
-    { href: personalInfo.social.linkedin, icon: <FaLinkedin />, label: "LinkedIn" },
-    { href: personalInfo.social.twitter, icon: <FaTwitter />, label: "Twitter" },
-    { href: personalInfo.social.instagram, icon: <FaInstagram />, label: "Instagram" },
+    { href: personalInfo.social.github,    icon: <FaGithub />,   label: "GitHub"   },
+    { href: personalInfo.social.linkedin,  icon: <FaLinkedin />, label: "LinkedIn" },
+    { href: personalInfo.social.leetcode,  icon: <SiLeetcode />, label: "LeetCode" },
+    { href: personalInfo.social.instagram, icon: <FaInstagram />,label: "Instagram"},
   ];
 
   // Live validation
@@ -75,16 +75,16 @@ export default function Contact() {
 
         {/* ── Page header ── */}
         <div className="text-center mb-16">
-          <p className="text-purple-400 text-sm font-semibold uppercase tracking-widest mb-3">
+          <p className="text-blue-400 text-sm font-semibold uppercase tracking-widest mb-3">
             Get In Touch
           </p>
           <h1 className="text-4xl sm:text-5xl font-bold text-white mb-4">
             Let's <span className="gradient-text">Talk</span>
           </h1>
-          <p className="text-gray-400 max-w-xl mx-auto">
+          <p className="text-slate-400 max-w-xl mx-auto">
             Have a project in mind? Want to collaborate? Or just want to say hi? My inbox is always open.
           </p>
-          <div className="w-16 h-1 rounded-full bg-gradient-to-r from-purple-500 to-indigo-500 mx-auto mt-6" />
+          <div className="w-16 h-1 rounded-full bg-gradient-to-r from-blue-500 to-blue-300 mx-auto mt-6" />
         </div>
 
         {/* ── Grid ── */}
@@ -92,29 +92,29 @@ export default function Contact() {
 
           {/* Contact info panel */}
           <div className="lg:col-span-2 flex flex-col gap-6">
-            <div className="rounded-2xl bg-[#111111] border border-[#1f1f1f] p-6">
+            <div className="rounded-2xl bg-[#111827] border border-[#1e293b] p-6">
               <h2 className="text-white font-bold text-xl mb-6">Contact Info</h2>
               <div className="space-y-4">
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 flex-shrink-0 mt-0.5">
+                  <div className="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 flex-shrink-0 mt-0.5">
                     <HiMail className="text-lg" />
                   </div>
                   <div>
-                    <div className="text-gray-500 text-xs uppercase tracking-wider mb-1">Email</div>
+                    <div className="text-slate-500 text-xs uppercase tracking-wider mb-1">Email</div>
                     <a
                       href={`mailto:${personalInfo.email}`}
-                      className="text-white text-sm hover:text-purple-400 transition-colors"
+                      className="text-white text-sm hover:text-blue-400 transition-colors"
                     >
                       {personalInfo.email}
                     </a>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 flex-shrink-0 mt-0.5">
+                  <div className="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 flex-shrink-0 mt-0.5">
                     <HiLocationMarker className="text-lg" />
                   </div>
                   <div>
-                    <div className="text-gray-500 text-xs uppercase tracking-wider mb-1">Location</div>
+                    <div className="text-slate-500 text-xs uppercase tracking-wider mb-1">Location</div>
                     <div className="text-white text-sm">{personalInfo.location}</div>
                   </div>
                 </div>
@@ -127,7 +127,7 @@ export default function Contact() {
                     <div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
                     <span className="text-sm font-medium">Currently Available</span>
                   </div>
-                  <p className="text-gray-500 text-xs mt-1">
+                  <p className="text-slate-500 text-xs mt-1">
                     Open to freelance projects and full-time roles.
                   </p>
                 </div>
@@ -135,7 +135,7 @@ export default function Contact() {
             </div>
 
             {/* Social links */}
-            <div className="rounded-2xl bg-[#111111] border border-[#1f1f1f] p-6">
+            <div className="rounded-2xl bg-[#111827] border border-[#1e293b] p-6">
               <h3 className="text-white font-semibold mb-4">Find Me Online</h3>
               <div className="grid grid-cols-2 gap-3">
                 {socialLinks.map(({ href, icon, label }) => (
@@ -144,7 +144,7 @@ export default function Contact() {
                     href={href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 px-3 py-2.5 rounded-xl bg-[#161616] border border-[#1f1f1f] text-gray-400 hover:text-purple-300 hover:border-purple-500/40 transition-all duration-200 text-sm"
+                    className="flex items-center gap-2 px-3 py-2.5 rounded-xl bg-[#111827] border border-[#1e293b] text-slate-400 hover:text-blue-300 hover:border-blue-500/40 transition-all duration-200 text-sm"
                   >
                     <span className="text-lg">{icon}</span>
                     {label}
@@ -156,7 +156,7 @@ export default function Contact() {
 
           {/* Contact Form */}
           <div className="lg:col-span-3">
-            <div className="rounded-2xl bg-[#111111] border border-[#1f1f1f] p-8">
+            <div className="rounded-2xl bg-[#111827] border border-[#1e293b] p-8">
               <h2 className="text-white font-bold text-xl mb-6">Send a Message</h2>
 
               {/* Success state */}
@@ -210,7 +210,7 @@ export default function Contact() {
 
                 {/* Message */}
                 <div className="flex flex-col gap-1.5">
-                  <label htmlFor="message" className="text-sm text-gray-400 font-medium">
+                  <label htmlFor="message" className="text-sm text-slate-400 font-medium">
                     Message
                   </label>
                   <textarea
@@ -221,10 +221,10 @@ export default function Contact() {
                     value={form.message}
                     onChange={handleChange}
                     onBlur={handleBlur}
-                    className={`w-full px-4 py-3 rounded-xl bg-[#161616] border text-white placeholder-gray-600 text-sm resize-none outline-none transition-all duration-200 focus:ring-2 focus:ring-purple-500/30 ${
+                    className={`w-full px-4 py-3 rounded-xl bg-[#111827] border text-white placeholder-[#1e293b]/70 text-sm resize-none outline-none transition-all duration-200 focus:ring-2 focus:ring-blue-500/30 ${
                       errors.message
                         ? "border-red-500/50 focus:border-red-500"
-                        : "border-[#2a2a2a] focus:border-purple-500/60"
+                        : "border-[#1e293b] focus:border-blue-500/60"
                     }`}
                   />
                   {errors.message && (
@@ -240,7 +240,7 @@ export default function Contact() {
                   id="submit-contact"
                   type="submit"
                   disabled={status === "submitting"}
-                  className="w-full py-3 rounded-xl bg-purple-600 hover:bg-purple-500 disabled:bg-purple-900 disabled:cursor-not-allowed text-white font-semibold transition-all duration-200 hover:shadow-[0_0_20px_rgba(168,85,247,0.4)] flex items-center justify-center gap-2"
+                  className="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-500 disabled:bg-blue-900 disabled:cursor-not-allowed text-white font-semibold transition-all duration-200 hover:shadow-[0_0_20px_rgba(59,130,246,0.4)] flex items-center justify-center gap-2"
                 >
                   {status === "submitting" ? (
                     <>
@@ -267,7 +267,7 @@ export default function Contact() {
 function FormField({ id, label, name, type, placeholder, value, error, onChange, onBlur }) {
   return (
     <div className="flex flex-col gap-1.5">
-      <label htmlFor={id} className="text-sm text-gray-400 font-medium">
+      <label htmlFor={id} className="text-sm text-slate-400 font-medium">
         {label}
       </label>
       <input
@@ -278,10 +278,10 @@ function FormField({ id, label, name, type, placeholder, value, error, onChange,
         value={value}
         onChange={onChange}
         onBlur={onBlur}
-        className={`w-full px-4 py-3 rounded-xl bg-[#161616] border text-white placeholder-gray-600 text-sm outline-none transition-all duration-200 focus:ring-2 focus:ring-purple-500/30 ${
+        className={`w-full px-4 py-3 rounded-xl bg-[#111827] border text-white placeholder-[#1e293b]/70 text-sm outline-none transition-all duration-200 focus:ring-2 focus:ring-blue-500/30 ${
           error
             ? "border-red-500/50 focus:border-red-500"
-            : "border-[#2a2a2a] focus:border-purple-500/60"
+            : "border-[#1e293b] focus:border-blue-500/60"
         }`}
       />
       {error && (
